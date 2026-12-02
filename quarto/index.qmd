@@ -74,6 +74,14 @@ CURRENT RESEARCH
 :::
 
 ::: {.paper year="WP"}
+### [Multivariate Stochastic Volatility Model with a General Leverage Specification](https://ssrn.com/abstract=7777098)
+
+Catania, L. and Rizzelli, G.
+
+[Working paper on SSRN [↗]{aria-hidden="true"}](https://ssrn.com/abstract=7777098){.small-link}
+:::
+
+::: {.paper year="WP"}
 ### [Autoregressive Models with Non-Causal ARCH Volatility](https://ssrn.com/abstract=6095631)
 
 Catania, L. and Mingoli, G.
