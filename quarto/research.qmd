@@ -44,7 +44,7 @@ Catania, L., Harvey, A. C., and Krabbe, F.
 
 Catania, L.
 
-[Working paper on SSRN [↗]{aria-hidden="true"}](https://ssrn.com/abstract=3662346){.small-link}
+[Working paper on SSRN [↗]{aria-hidden="true"}](https://ssrn.com/abstract=3578656){.small-link}
 :::
 
 ::: {.paper year="WP"}
