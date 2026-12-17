@@ -24,11 +24,11 @@ Time series, dynamic distributions, volatility, and risk.
 ## Working papers [6]{.count}
 
 ::: {.paper year="WP"}
-### [Autoregressive Models with Non-Causal ARCH Volatility](https://ssrn.com/abstract=6095631)
+### [Asymptotics for $L_\nu$-norms of kernel density estimators for two-sided linear processes with applications to testing, prediction, and imputation](https://ssrn.com/abstract=7836878)
 
 Catania, L. and Mingoli, G.
 
-[Working paper on SSRN [↗]{aria-hidden="true"}](https://ssrn.com/abstract=6095631){.small-link}
+[Working paper on SSRN [↗]{aria-hidden="true"}](https://ssrn.com/abstract=7836878){.small-link}
 :::
 
 ::: {.paper year="WP"}
@@ -37,6 +37,22 @@ Catania, L. and Mingoli, G.
 Catania, L., Harvey, A. C., and Krabbe, F.
 
 [Working paper on SSRN [↗]{aria-hidden="true"}](https://ssrn.com/abstract=7544720){.small-link}
+:::
+
+::: {.paper year="WP"}
+### [Multivariate Stochastic Volatility Model with a General Leverage Specification](https://ssrn.com/abstract=7777098)
+
+Catania, L. and Rizzelli, G.
+
+[Working paper on SSRN [↗]{aria-hidden="true"}](https://ssrn.com/abstract=7777098){.small-link}
+:::
+
+::: {.paper year="WP"}
+### [Autoregressive Models with Non-Causal ARCH Volatility](https://ssrn.com/abstract=6095631)
+
+Catania, L. and Mingoli, G.
+
+[Working paper on SSRN [↗]{aria-hidden="true"}](https://ssrn.com/abstract=6095631){.small-link}
 :::
 
 ::: {.paper year="WP"}
